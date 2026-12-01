@@ -21,7 +21,7 @@ SAVE_DIR="$HOME/Downloads/yt"
 # Check for video or playlist and execute accordingly
 if [[ -n $audio ]]; then
   echo "Downloading audio $audio..."
-  yt-dlp --cookies-from-browser firefox -x -P "$SAVE_DIR" -o "%(uploader)s/%(title)s.%(ext)s" "$audio"
+  yt-dlp --cookies-from-browser firefox -x -P "$SAVE_DIR" -o "$HOME/Music/%(title)s.%(ext)s" "$audio"
 elif [[ -n $video ]]; then
   echo "Downloading video $video..."
   yt-dlp --cookies-from-browser firefox -P "$SAVE_DIR" -S "res:720" -o "%(uploader)s/%(title)s.%(ext)s" "$video"

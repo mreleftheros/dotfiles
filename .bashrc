@@ -6,9 +6,8 @@
 alias ls='ls --color=auto'
 PS1='[\u@\h \W]\$ '
 
-alias ll='ls -la'
+alias l='ls -la'
 alias po='sudo poweroff'
-alias cl='clear'
 alias tmux='tmux -2'
 alias gs='git status'
 alias brs='sudo brightnessctl set 20%'
@@ -20,6 +19,7 @@ alias py='python main.py'
 alias v='nvim'
 alias vi='nvim'
 alias vim='nvim'
+alias x='hx'
 alias zine='zine --debounce 1000 --port 3000'
 
 export NVM_DIR="$HOME/.config/nvm"
